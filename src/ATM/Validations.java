@@ -41,9 +41,5 @@ final public class Validations {
         return "";
     }
 
-    private static boolean validateTransaction(){
-        return true;
-    }
-
 
 }

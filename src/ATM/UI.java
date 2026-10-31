@@ -1,9 +1,8 @@
 package ATM;
 
-import java.util.Scanner;
+import static ATM.Constants.INPUT;
 
 final public class UI {
-    final static Scanner INPUT = new Scanner(System.in);
 
     final static String limitTND = "-------------------------------------------------------";
 
